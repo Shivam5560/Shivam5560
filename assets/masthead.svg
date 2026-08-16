@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="208" viewBox="0 0 880 208" role="img" aria-label="Shivam Sourav, Associate Software Engineer at Nomura Research Institute">
+<rect width="880" height="208" rx="8" fill="#121A20"/>
+<rect x=".5" y=".5" width="879" height="207" rx="7.5" fill="none" stroke="#2A363E"/>
+<g stroke="#5A9C8B" stroke-width="1" fill="none">
+<line x1="598" y1="52" x2="646" y2="34" opacity="0.13"/>
+<line x1="646" y1="34" x2="700" y2="58" opacity="0.13"/>
+<line x1="700" y1="58" x2="752" y2="40" opacity="0.13"/>
+<line x1="752" y1="40" x2="806" y2="62" opacity="0.13"/>
+<line x1="806" y1="62" x2="838" y2="36" opacity="0.13"/>
+<line x1="598" y1="52" x2="612" y2="104" opacity="0.13"/>
+<line x1="646" y1="34" x2="664" y2="88" opacity="0.42"/>
+<line x1="700" y1="58" x2="716" y2="112" opacity="0.13"/>
+<line x1="752" y1="40" x2="768" y2="92" opacity="0.13"/>
+<line x1="806" y1="62" x2="820" y2="116" opacity="0.13"/>
+<line x1="612" y1="104" x2="664" y2="88" opacity="0.13"/>
+<line x1="664" y1="88" x2="716" y2="112" opacity="0.13"/>
+<line x1="716" y1="112" x2="768" y2="92" opacity="0.13"/>
+<line x1="768" y1="92" x2="820" y2="116" opacity="0.13"/>
+<line x1="612" y1="104" x2="586" y2="152" opacity="0.13"/>
+<line x1="664" y1="88" x2="638" y2="168" opacity="0.13"/>
+<line x1="716" y1="112" x2="692" y2="148" opacity="0.13"/>
+<line x1="768" y1="92" x2="744" y2="172" opacity="0.13"/>
+<line x1="820" y1="116" x2="798" y2="150" opacity="0.13"/>
+<line x1="586" y1="152" x2="638" y2="168" opacity="0.13"/>
+<line x1="638" y1="168" x2="692" y2="148" opacity="0.13"/>
+<line x1="692" y1="148" x2="744" y2="172" opacity="0.13"/>
+<line x1="744" y1="172" x2="798" y2="150" opacity="0.13"/>
+<line x1="798" y1="150" x2="846" y2="174" opacity="0.13"/>
+<line x1="646" y1="34" x2="716" y2="112" opacity="0.13"/>
+<line x1="664" y1="88" x2="692" y2="148" opacity="0.42"/>
+<line x1="768" y1="92" x2="798" y2="150" opacity="0.13"/>
+</g>
+<circle cx="598" cy="52" r="2.6" fill="#8A979E" opacity=".38"/>
+<circle cx="646" cy="34" r="4.2" fill="#5A9C8B"/>
+<circle cx="646" cy="34" r="8.5" fill="none" stroke="#5A9C8B" stroke-width="1" opacity=".35"/>
+<circle cx="700" cy="58" r="2.6" fill="#8A979E" opacity=".38"/>
+<circle cx="752" cy="40" r="2.6" fill="#8A979E" opacity=".38"/>
+<circle cx="806" cy="62" r="2.6" fill="#8A979E" opacity=".38"/>
+<circle cx="838" cy="36" r="2.6" fill="#8A979E" opacity=".38"/>
+<circle cx="612" cy="104" r="2.6" fill="#8A979E" opacity=".38"/>
+<circle cx="664" cy="88" r="4.2" fill="#5A9C8B"/>
+<circle cx="664" cy="88" r="8.5" fill="none" stroke="#5A9C8B" stroke-width="1" opacity=".35"/>
+<circle cx="716" cy="112" r="2.6" fill="#8A979E" opacity=".38"/>
+<circle cx="768" cy="92" r="4.2" fill="#5A9C8B"/>
+<circle cx="768" cy="92" r="8.5" fill="none" stroke="#5A9C8B" stroke-width="1" opacity=".35"/>
+<circle cx="820" cy="116" r="2.6" fill="#8A979E" opacity=".38"/>
+<circle cx="586" cy="152" r="2.6" fill="#8A979E" opacity=".38"/>
+<circle cx="638" cy="168" r="2.6" fill="#8A979E" opacity=".38"/>
+<circle cx="692" cy="148" r="4.2" fill="#5A9C8B"/>
+<circle cx="692" cy="148" r="8.5" fill="none" stroke="#5A9C8B" stroke-width="1" opacity=".35"/>
+<circle cx="744" cy="172" r="2.6" fill="#8A979E" opacity=".38"/>
+<circle cx="798" cy="150" r="2.6" fill="#8A979E" opacity=".38"/>
+<circle cx="846" cy="174" r="2.6" fill="#8A979E" opacity=".38"/>
+<defs><linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#121A20"/><stop offset="1" stop-color="#121A20" stop-opacity="0"/></linearGradient></defs><rect x="500" y="0" width="150" height="208" fill="url(#fade)"/>
+<text x="34" y="86" font-family="Iowan Old Style,Palatino Linotype,Palatino,Georgia,serif" font-size="46" fill="#E6E1D7" letter-spacing="-0.8">Shivam Sourav</text>
+<rect x="35" y="108" width="38" height="2" rx="1" fill="#5A9C8B"/>
+<text x="34" y="140" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" font-size="12.5" letter-spacing="1.5" fill="#8A979E">ASSOCIATE SOFTWARE ENGINEER<tspan fill="#2A363E"> / </tspan><tspan fill="#8A979E">NOMURA RESEARCH INSTITUTE</tspan></text>
+<text x="34" y="164" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" font-size="12.5" letter-spacing="1.5" fill="#5A9C8B" opacity=".92">RETRIEVAL SYSTEMS<tspan fill="#2A363E"> / </tspan><tspan fill="#5A9C8B">KNOWLEDGE GRAPHS</tspan><tspan fill="#2A363E"> / </tspan><tspan fill="#5A9C8B">DISTRIBUTED SERVICES</tspan></text>
+</svg>
